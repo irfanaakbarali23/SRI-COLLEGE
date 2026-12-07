@@ -1,0 +1,6 @@
+{
+  "name": "SRI College of Pharmacy and Polytechnic",
+  "description": "Official website of SRI College of Pharmacy and Polytechnic, Birudhur, Vandavasi, Tamil Nadu — managed by Vandavasi Sambuvarayar Educational Trust (Est. 1998).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
